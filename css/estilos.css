@@ -1,0 +1,328 @@
+
+/* =====================================
+   AVENTÚRATE RD
+   Hoja de estilos principal
+===================================== */
+
+
+/* Configuración basica y Box Model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+font-family: "Times New Roman", Times, serif;
+    background-color: #F5EFE8;
+    color: #591D32;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #591D32;
+    color: #F5EFE8;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 4px;
+     font-family: 'Cinzel', serif;
+}
+
+header p {
+     font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: normal;
+    color: #D6B5B5;
+}
+
+/* Tipografía de las tarjetas de destinos */
+.tarjeta h3,        
+.tarjeta h2,
+.tarjeta p {
+   font-family: "Times New Roman", Times;
+}
+
+
+/* Navegación */
+
+nav {
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    list-style: none;
+}
+
+nav a {
+    color: #F5EFE8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #D6B5B5;
+}
+
+
+/* Estructura general */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 55px;
+}
+
+section h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Sección principal de Inicio */
+
+#inicio {
+    background: linear-gradient(135deg, #591D32, #8C4056);
+    color: #F5EFE8;
+    text-align: center;
+    padding: 90px 25px;
+    border-radius: 12px;
+}
+
+#inicio h2 {
+    font-size: 38px;
+}
+
+#inicio p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 18px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #F5EFE8;
+    color: #591D32;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#inicio a:hover {
+    background-color: #D6B5B5;
+}
+
+/* Tarjetas */
+
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.tarjeta {
+    flex: 1 1 250px;
+    background-color:#F5EFE8;
+    padding: 30px;
+    border: 1px solid #D6B5B5;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(89, 29, 50, 0.10);
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+}
+
+.tarjeta h3 {
+    color: #8C4056;
+    margin-bottom: 12px;
+}
+
+
+
+.tarjeta:first-child {
+    border-top: 5px solid #591D32;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #591D32;
+    color: #F5EFE8;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* Diseño adaptable para celulares */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    #inicio {
+        padding: 55px 18px;
+    }
+
+    #inicio h2 {
+        font-size: 27px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .contenedor-tarjetas {
+        flex-direction: column;
+    }
+
+}
+
+
+ /* MENÚ DE NAVEGACIÓN BOOTSTRAP */
+.barra-navegacion {
+    background-color: #591D32;
+    padding: 10px 0;
+}
+
+.barra-navegacion .navbar-brand {
+    color: #F5EFE8;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.barra-navegacion .nav-link {
+    color: #F5EFE8;
+    padding: 10px 15px;
+    transition: color 0.3s ease;
+}
+
+.barra-navegacion {
+    background-color: #591D32;
+    padding: 10px 0;
+}
+
+
+.barra-navegacion .navbar-brand:hover {
+    color: #D6B5B5;
+}
+
+/* Alinear las imágenes */
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+/* Diseño de la página Nosotros */
+
+.nosotros-page {
+    max-width: 1100px;
+}
+
+.nosotros-page h1 {
+    text-align: center;
+    color: #591D32;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.nosotros-page h2 {
+    color: #8C4056;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.nosotros-page h3 {
+    color: #591D32;
+    margin-top: 20px;
+}
+
+.nosotros-page section {
+    background-color:#F5EFE8;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(89, 29, 50, 0.22),
+                0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.nosotros-page p,
+.nosotros-page li {
+    line-height: 1.8;
+}
+
+.nosotros-page aside {
+    background-color: #591D32;
+    color: #F5EFE8;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.nosotros-page aside h3 {
+    color: #F5EFE8;
+}
+
+.nosotros-page aside .btn {
+    background-color: #F5EFE8;
+    color: #591D32;
+    border: none;
+}
+
+.nosotros-page aside .btn:hover {
+    background-color: #D6B5B5;
+}
+
+/* Botón de ubicación en la página de contacto */
+.contacto-page .boton-ubicacion {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #591D32;
+    color: #F5EFE8;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.contacto-page .boton-ubicacion:hover {
+    background-color: #8C4056;
+}
